@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Official support for PrintWise 3D.">
+<title>PrintWise 3D | Official Support</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1220;
+  color: #f1f5f9;
+  line-height: 1.8;
+}
+
+header {
+  padding: 55px 20px;
+  text-align: center;
+  background: #111c30;
+  border-bottom: 3px solid #ff8c32;
+}
+
+h1 {
+  font-size: 42px;
+  margin: 0;
+}
+
+.accent { color: #ff8c32; }
+
+.subtitle { color: #b8c5d6; }
+
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 25px 20px;
+}
+
+section {
+  background: #152034;
+  border: 1px solid #29364c;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #ff9b50;
+  margin-top: 0;
+}
+
+a { color: #ffad70; }
+
+.button {
+  display: inline-block;
+  background: #ff8c32;
+  color: #101827;
+  padding: 12px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+button {
+  background: #243249;
+  color: white;
+  border: 1px solid #53627a;
+  padding: 9px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button.active {
+  background: #ff8c32;
+  color: #101827;
+}
+
+details {
+  padding: 12px 0;
+  border-bottom: 1px solid #344158;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #b8c5d6;
+  font-size: 14px;
+}
+
+[hidden] { display: none !important; }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>PrintWise <span class="accent">3D</span></h1>
+  <p class="subtitle">3D PRINTING MANAGER</p>
+
+  <nav aria-label="Language">
+    <button class="active" data-lang="en"
+      onclick="setLanguage('en')">English</button>
+    <button data-lang="ar"
+      onclick="setLanguage('ar')">العربية</button>
+    <button data-lang="he"
+      onclick="setLanguage('he')">עברית</button>
+  </nav>
+</header>
+
+<main>
+
+<div id="en" lang="en" dir="ltr">
+
+<section>
+  <h2>Welcome to PrintWise 3D Support</h2>
+  <p>PrintWise 3D helps you calculate 3D printing
+  costs, manage printers and filaments, determine
+  profitable prices, and create professional PDF
+  quotations.</p>
+</section>
+
+<section>
+  <h2>Contact Support</h2>
+  <p>Need help, found a bug, or have a suggestion?
+  Contact us by email.</p>
+
+  <a class="button"
+    href="mailto:Printwise3d.contact@yahoo.com">
+    Contact Support
+  </a>
+
+  <p>Printwise3d.contact@yahoo.com</p>
+
+  <p>When reporting an issue, please include your
+  device model, app version, and a description
+  of the problem. Avoid sharing sensitive information.</p>
+</section>
+
+<section>
+  <h2>Frequently Asked Questions</h2>
+
+  <details>
+    <summary>Do I need an account?</summary>
+    <p>No. PrintWise 3D does not require an account.</p>
+  </details>
+
+  <details>
+    <summary>Where is my data stored?</summary>
+    <p>Your app records are stored locally on
+    your device.</p>
+  </details>
+
+  <details>
+    <summary>Can I back up my data?</summary>
+    <p>Use the backup and restore features in
+    the application settings. Keep your backup
+    file in a safe location.</p>
+  </details>
+
+  <details>
+    <summary>How can I report a pricing issue?</summary>
+    <p>Contact support with the calculation inputs
+    and expected result, without including private
+    customer information.</p>
+  </details>
+
+  <details>
+    <summary>Can I request a new feature?</summary>
+    <p>Yes. We welcome suggestions and feedback
+    through our support email.</p>
+  </details>
+</section>
+
+<section>
+  <h2>Privacy</h2>
+  <p>Learn how PrintWise 3D handles your data.</p>
+  <a href="privacy.html">Read our Privacy Policy</a>
+</section>
+
+</div>
+
+<div id="ar" lang="ar" dir="rtl" hidden>
+
+<section>
+  <h2>مرحباً بك في مركز الدعم</h2>
+  <p>يساعدك تطبيق PrintWise 3D على حساب تكاليف
+  الطباعة ثلاثية الأبعاد وإدارة الطابعات والخيوط
+  وتحديد الأسعار وإنشاء عروض أسعار بصيغة PDF.</p>
+</section>
+
+<section>
+  <h2>تواصل معنا</h2>
+  <p>إذا واجهت مشكلة أو لديك اقتراح، يمكنك
+  التواصل معنا عبر البريد الإلكتروني.</p>
+
+  <a class="button"
+    href="mailto:Printwise3d.contact@yahoo.com">
+    التواصل مع الدعم
+  </a>
+
+  <p dir="ltr">Printwise3d.contact@yahoo.com</p>
+
+  <p>يرجى إرفاق نوع الجهاز وإصدار التطبيق
+  ووصف المشكلة دون مشاركة معلومات حساسة.</p>
+</section>
+
+<section>
+  <h2>الأسئلة الشائعة</h2>
+
+  <details>
+    <summary>هل أحتاج إلى إنشاء حساب؟</summary>
+    <p>لا، التطبيق لا يتطلب إنشاء حساب.</p>
+  </details>
+
+  <details>
+    <summary>أين يتم حفظ بياناتي؟</summary>
+    <p>يتم حفظ سجلات التطبيق محلياً على جهازك.</p>
+  </details>
+
+  <details>
+    <summary>هل يمكنني إنشاء نسخة احتياطية؟</summary>
+    <p>نعم، من خلال ميزة النسخ الاحتياطي
+    والاستعادة في إعدادات التطبيق.</p>
+  </details>
+
+  <details>
+    <summary>كيف أبلغ عن خطأ في حساب الأسعار؟</summary>
+    <p>أرسل تفاصيل الحساب والنتيجة المتوقعة
+    إلى بريد الدعم دون مشاركة بيانات العملاء الخاصة.</p>
+  </details>
+
+  <details>
+    <summary>هل يمكنني اقتراح ميزة جديدة؟</summary>
+    <p>نعم، نرحب بجميع الاقتراحات عبر بريد الدعم.</p>
+  </details>
+</section>
+
+<section>
+  <h2>الخصوصية</h2>
+  <p>تعرف على كيفية تعامل التطبيق مع بياناتك.</p>
+  <a href="privacy.html">سياسة الخصوصية</a>
+</section>
+
+</div>
+
+<div id="he" lang="he" dir="rtl" hidden>
+
+<section>
+  <h2>ברוכים הבאים למרכז התמיכה</h2>
+  <p>אפליקציית PrintWise 3D מאפשרת לחשב עלויות
+  הדפסה בתלת ממד, לנהל מדפסות וחומרי הדפסה,
+  לקבוע מחירים ולהפיק הצעות מחיר בקובצי PDF.</p>
+</section>
+
+<section>
+  <h2>יצירת קשר</h2>
+  <p>נתקלתם בבעיה או שיש לכם הצעה לשיפור?
+  ניתן לפנות אלינו באמצעות הדואר האלקטרוני.</p>
+
+  <a class="button"
+    href="mailto:Printwise3d.contact@yahoo.com">
+    פנייה לתמיכה
+  </a>
+
+  <p dir="ltr">Printwise3d.contact@yahoo.com</p>
+
+  <p>בעת דיווח על תקלה, נא לציין את דגם המכשיר,
+  גרסת האפליקציה ותיאור התקלה ללא מידע רגיש.</p>
+</section>
+
+<section>
+  <h2>שאלות נפוצות</h2>
+
+  <details>
+    <summary>האם נדרש חשבון משתמש?</summary>
+    <p>לא. אין צורך ביצירת חשבון.</p>
+  </details>
+
+  <details>
+    <summary>היכן נשמרים הנתונים שלי?</summary>
+    <p>נתוני האפליקציה נשמרים מקומית במכשיר.</p>
+  </details>
+
+  <details>
+    <summary>האם ניתן לגבות את הנתונים?</summary>
+    <p>כן, באמצעות אפשרויות הגיבוי והשחזור
+    בהגדרות האפליקציה.</p>
+  </details>
+
+  <details>
+    <summary>כיצד מדווחים על שגיאה בחישוב מחיר?</summary>
+    <p>שלחו לתמיכה את נתוני החישוב והתוצאה הצפויה,
+    ללא פרטים אישיים של לקוחות.</p>
+  </details>
+
+  <details>
+    <summary>האם ניתן להציע תכונה חדשה?</summary>
+    <p>כן, נשמח לקבל הצעות באמצעות הדואר האלקטרוני.</p>
+  </details>
+</section>
+
+<section>
+  <h2>פרטיות</h2>
+  <p>מידע על אופן הטיפול בנתונים באפליקציה.</p>
+  <a href="privacy.html">מדיניות פרטיות</a>
+</section>
+
+</div>
+
+</main>
+
+<footer>
+  &copy; 2026 PrintWise 3D. All rights reserved.
+</footer>
+
+<script>
+function setLanguage(lang) {
+  ['en', 'ar', 'he'].forEach(function(id) {
+    document.getElementById(id).hidden = id !== lang;
+  });
+
+  document.documentElement.lang = lang;
+  document.documentElement.dir =
+    lang === 'en' ? 'ltr' : 'rtl';
+
+  document.querySelectorAll('nav button')
+    .forEach(function(button) {
+      const active = button.dataset.lang === lang;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', active);
+    });
+}
+
+setLanguage('en');
+</script>
+
+</body>
+</html>
